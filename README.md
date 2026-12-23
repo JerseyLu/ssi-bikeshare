@@ -1,4 +1,4 @@
-# Station inventory stability: model and benchmarks
+# Station self-balancing in docked bike-sharing system: model and benchmarks
 
 Code for the predictive models of the study on the built environment and station
 inventory stability (Station Self-Balancing Index, SSI) in docked bike-sharing.
@@ -31,3 +31,6 @@ One row per station:
 
 Coordinates are projected to UTM 31N (EPSG:25831); change `project()` for other regions.
 Data are not included. Exact numbers also depend on row order and package versions.
+
+## Data
+The bike-sharing dataset is available at OpenDataBCN (https://opendata-ajuntament.barcelona.cat/data/ca/dataset/estat-estacions-bicing).
